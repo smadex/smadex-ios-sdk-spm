@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SmadexSDK",
-            url: "https://downloads.smadex.com/public/SmadexSDK-0.10.3.xcframework.zip",
-            checksum: "58144459c13004c04cc195b03c40c3167363774d379e05023a1d9804bd9559bf"
+            url: "https://downloads.smadex.com/public/SmadexSDK-0.10.4.xcframework.zip",
+            checksum: "0930a983d021da0d209b34f02296aa8b7666b99f45c32b3c5c21a9a7f0d87aef"
         )
     ]
 )
